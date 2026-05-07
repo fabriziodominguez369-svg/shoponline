@@ -1,0 +1,12 @@
+{
+  "name": "variusonline",
+  "version": "1.0.0",
+  "firestore": {
+  "rules": "firestore.rules"
+},
+  "description": "Tienda online VariusOnline",
+  "dependencies": {
+    "firebase-admin": "^13.8.0",
+    "firebase-functions": "^7.2.5"
+  }
+}

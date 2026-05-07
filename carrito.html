@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tienda - Varius</title>
+
+  
+  <title>Tienda Varius | Calidad y Estilo en un solo lugar</title>
+  <meta name="description"
+    content="Explora el catálogo exclusivo de Varius. Encuentra los mejores productos con envíos a domicilio y una experiencia de compra única." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.variusonline.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tienda Varius - Catálogo Online" />
+  <meta property="og:description"
+    content="Explora nuestro catálogo exclusivo: Belleza, Tecnología y Cuidado Personal. ¡Envíos rápidos y seguros!" />
+  <meta property="og:url" content="https://www.variusonline.com/" />
+  <meta property="og:image" content="https://www.variusonline.com/assets/img/og-images.png" />
+  <meta property="og:site_name" content="Varius" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tienda Varius" />
+  <meta name="twitter:description" content="Explora nuestro catálogo y aprovecha nuestras ofertas." />
+  <meta name="twitter:image" content="https://www.variusonline.com/assets/img/og-images.png" />
+
+  
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="/assets/css/carrito.css">
+  <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1447229266852557');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1447229266852557&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+  <style>
+    .field-inline-wrapper {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    #cust_operator {
+      width: 90px;
+      min-width: 75px;
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px solid #e6eef6;
+    }
+
+    #cust_phone {
+      flex: 1;
+      min-width: 110px;
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px solid #e6eef6;
+    }
+        /* Forzamos que el contenedor sea una columna siempre */
+.cart-page {
+  display: flex;
+  flex-direction: column; /* Esto evita que se pongan a los lados */
+  align-items: center;    /* Centra ambos cards */
+  max-width: 500px;       /* Ajusta este ancho al de tu carrito */
+  margin: 0 auto;         /* Centra todo el bloque en la página */
+  gap: 15px;              /* Espacio entre el card promo y el carrito */
+}
+
+/* Aseguramos que el card promocional no supere el ancho del carrito */
+.promo-card-glass {
+  width: 100%;
+  box-sizing: border-box; /* Para que el padding no afecte el ancho total */
+}
+
+/* Mantenemos el diseño horizontal interno del card */
+.promo-content {
+  display: flex;
+  flex-direction: row;    /* Siempre horizontal */
+  align-items: center;
+  justify-content: space-between;
+}
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="brand">
+         <img src="/admin/assets/img/logo-horizontal.webp" width="100rem" alt="Varius">
+    </div>
+    <nav class="top-actions">
+  <a href="/login.html" class="cart-btn" aria-label="Mi Perfil">👤</a>
+  <button id="openCartBtn" class="cart-btn" aria-label="Abrir carrito">
+    🛒 <span id="cartCount">0</span>
+  </button>
+</nav>
+  </header>
+
+  <div class="ticker-wrapper">
+    <div class="ticker-mask">
+      <div class="ticker-content">
+        <span>✨ Precio Tasa Euro✨</span>
+        <span>💳 Paga al Recibir 💳</span>
+        <span>🚀 Delivery Gratis en Caracas y Valencia 🚀</span>
+        <span>✨ Precio Tasa Euro ✨</span>
+        <span>💳 Paga al Recibir 💳</span>
+        <span>🚀 Delivery Gratis en Caracas y Valencia 🚀</span>
+        <span>💳 Paga al Recibir 💳</span>
+        <span>🚀 Delivery Gratis en Caracas y Valencia 🚀</span>
+      </div>
+    </div>
+  </div>
+  
+  <main class="container">
+
+    <!-- Página de carrito: dividida en panel izquierdo (carrito) y derecho (checkout) -->
+    <section id="cartPage" class="cart-page">
+      <div class="promo-card-glass">
+        <div class="promo-content">
+          <div class="promo-info">
+            <img src="assets/img/revista-de-moda.gif" width="100%" alt="Catálogo" class="promo-gif">
+            <div class="promo-text">
+              <h4>Conoce todo nuestro catálogo</h4>
+              <p>Descubre las mejores ofertas</p>
+            </div>
+          </div>
+          <a href="/catalogo.html" class="btn-promo">Ver Catálogo</a>
+        </div>
+      </div>
+      <!-- Panel carrito (ahora inline, puede minimizarse) -->
+      <aside id="cartPanel" class="cart-panel" role="region" aria-label="Carrito">
+        <header class="cart-header">
+          <div class="cart-header-left">
+            <h2>Tu Carrito</h2>
+            <div class="cart-subhead">Envío: <strong id="cartShippingInline">GRATIS</strong></div>
+          </div>
+          <button id="minimizeCartBtn" class="mini-toggle" aria-label="Minimizar carrito"
+            title="Minimizar carrito">—</button>
+        </header>
+        <br>
+        <div id="selectedProducts" class="selected-products" aria-live="polite" tabindex="0">
+          <!-- Productos seleccionados con quantity > 0 -->
+        </div>
+
+        <hr class="divider">
+
+        <!-- MOVIDO: Resumen y acciones (ahora antes de "Productos Disponibles") -->
+        <div class="cart-summary" id="cartSummaryInline" aria-live="polite">
+          <div>Subtotal: <strong id="cartSubtotalInline">$0</strong></div>
+          <div>Envío: <strong id="cartShippingInline2">GRATIS</strong></div>
+          <div class="total" style="margin-top:8px;font-weight:800">Total: <strong id="cartTotalInline">$0</strong>
+          </div>
+        </div>
+
+        <div class="cart-actions-inline">
+          <button id="continueWithData" class="btn-primary" disabled>Continuar con mis datos</button>
+            <button type="button" onclick="window.clearCart()" 
+              class="bg-emerald-100 text-emerald-700 px-6 py-3 rounded-2xl font-bold hover:bg-emerald-200 transition-all">
+                Vaciar Carrito
+            </button>
+        </div>
+
+      </aside>
+
+      <!-- Panel checkout (right) -->
+      <section id="checkoutPanel" class="checkout-panel hidden" role="region" aria-label="Checkout">
+        <header class="checkout-header">
+          <button id="backToCart" class="back" aria-label="Volver al carrito">←</button>
+          <h3 id="checkoutTotalHeader">Total: $0</h3>
+        </header>
+        <form id="checkoutForm" class="checkout-form" novalidate>
+          <div class="form-row">
+            <label for="cust_name">Nombre y Apellido <span class="req">*</span></label>
+            <input id="cust_name" name="name" type="text" placeholder="Ej: Ana Martínez" required autocomplete="name">
+            <div id="cust_name_err" class="field-err" aria-live="polite"></div>
+          </div>
+
+          <div class="field-inline-wrapper">
+            <select id="cust_operator" name="operator">
+              <option value="58414">0414</option>
+              <option value="58424">0424</option>
+              <option value="58412">0412</option>
+              <option value="58422">0422</option>
+              <option value="58416">0416</option>
+              <option value="58426">0426</option>
+            </select>
+            <input id="cust_phone" type="text" placeholder="Ej: 1234567" maxlength="7" />
+          </div>
+
+          <div class="form-row" style="position:relative;">
+            <label for="cust_address">Dirección Completa <span class="req">*</span></label>
+            <button type="button" id="btnGeoLocation" class="btn-secondary"
+              style="margin-bottom:8px;width: fit-content;align-self: flex-start;">
+              📍 Ubicación
+            </button>
+            <textarea id="cust_address" name="address" placeholder="Calle, número, colonia, ciudad" required></textarea>
+            <div id="geo_error" class="field-err" aria-live="polite" style="margin-top:3px;"></div>
+            <input type="hidden" id="cust_lat" name="lat">
+            <input type="hidden" id="cust_lng" name="lng">
+          </div>
+
+          <div class="form-actions">
+            <button id="checkoutSubmitBtn" type="submit" class="btn-primary" disabled>Confirmar pedido</button>
+            <button type="button" id="cancelCheckout" class="btn-secondary">Cancelar</button>
+          </div>
+          <div id="checkoutMsg" class="form-msg" aria-live="polite"></div>
+        </form>
+      </section>
+    </section>
+
+  </main>
+
+  <!-- Custom confirm modal (mejor estilo y accesible) -->
+  <div id="confirmModal" class="confirm-modal hidden" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="confirmTitle">
+    <div class="confirm-panel" role="document">
+      <div class="confirm-body">
+        <h4 id="confirmTitle" class="confirm-title">Confirmar</h4>
+        <p id="confirmMessage">¿Estás seguro?</p>
+      </div>
+      <div class="confirm-actions">
+        <button id="confirmCancel" class="btn-secondary">Cancelar</button>
+        <button id="confirmAccept" class="btn-primary">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product modal (slider + detalles) -->
+  <div id="productModal" class="product-modal hidden" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="productModalTitle">
+    <div class="product-modal-panel" role="document">
+      <button id="productModalClose" class="product-modal-close" aria-label="Cerrar">✕</button>
+      <div class="product-modal-body">
+        <div class="product-modal-left">
+          <div class="product-modal-slider" id="productModalSlider" aria-live="polite"></div>
+          <div class="product-modal-thumbs" id="productModalThumbs" aria-hidden="false"></div>
+          <button class="product-modal-nav prev" id="productModalPrev" aria-label="Anterior foto">‹</button>
+          <button class="product-modal-nav next" id="productModalNext" aria-label="Siguiente foto">›</button>
+        </div>
+        <div class="product-modal-right">
+          <div id="productRibbon" class="product-ribbon" aria-hidden="true">Oferta</div>
+          <h2 id="productModalTitle"></h2>
+          <div id="productModalCategory" class="product-modal-category"></div>
+          <div id="productModalPrices" class="product-modal-prices"></div>
+          <div style="max-height: 250px; overflow-y: auto; padding-right: 10px; margin-bottom: 15px;">
+            <p id="productModalDescription" class="product-modal-description"></p>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
+            <label style="display:flex;align-items:center;gap:8px">Cantidad:
+              <input id="productModalQty" type="number" min="1" max="999" value="1"
+                style="width:80px;padding:6px;border-radius:8px;border:1px solid #e6eef6">
+            </label>
+            <button id="productModalAdd" class="btn-primary">Agregar</button>
+            <button id="productModalViewFull" class="btn-secondary" style="display:none">Ver página</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmación simple inline -->
+  <div id="orderConfirmInline" class="order-confirm hidden" role="status" aria-live="polite">
+    <div class="confirm-inner">
+      <h3>Pedido enviado</h3>
+      <p id="orderConfirmText">Su pedido será atendido pronto. Gracias por comprar con nosotros.</p>
+      <button id="closeConfirm" class="btn-primary">Cerrar</button>
+    </div>
+  </div>
+
+  <div id="vpnModal" class="product-modal" style="display: none;">
+    <div class="product-modal-panel" style="max-width: 500px; text-align: center;">
+      <div class="product-modal-body">
+        <div style="width: 100%;">
+          <span style="font-size: 3rem;">🌐</span>
+          <h2 style="margin-top: 1rem; color: var(--text);">VPN Detectado</h2>
+          <p style="color: var(--muted); margin-bottom: 1.5rem; line-height: 1.6;">
+            Hemos detectado que estás utilizando una conexión VPN o Proxy. Por motivos de seguridad y para procesar tu
+            compra correctamente, por favor <strong>desactiva el VPN</strong> y recarga la página.
+          </p>
+          <button onclick="window.location.reload()" class="btn-primary" style="width: 100%;">
+            Recargar Página
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© Varius - Todos los derechos reservados</div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/pedidos-data.js"></script>
+  <script type="module" src="/assets/js/ui-animations.js"></script>
+  <script type="module" src="/assets/js/visits.js"></script>
+  <script type="module" src="/assets/js/anti-vpn.js"></script>
+  <script type="module" src="/assets/js/catalogo.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  
+  <title>Tienda Varius | Calidad y Estilo en un solo lugar</title>
+  <meta name="description" content="Explora el catálogo exclusivo de Varius. Encuentra los mejores productos con envíos a domicilio y una experiencia de compra única." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.variusonline.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tienda Varius - Catálogo Online" />
+  <meta property="og:description" content="Descubre nuestra colección exclusiva. Compra fácil, rápido y seguro en Varius." />
+  <meta property="og:url" content="https://www.variusonline.com/" />
+  <meta property="og:image" content="https://www.variusonline.com/assets/img/og-images.png" />
+  <meta property="og:site_name" content="Varius" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tienda Varius" />
+  <meta name="twitter:description" content="Explora nuestro catálogo y aprovecha nuestras ofertas." />
+  <meta name="twitter:image" content="https://www.variusonline.com/assets/img/og-images.png" />
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="/assets/css/carrito.css">
+  <link rel="stylesheet" href="/assets/css/catalogo.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1447229266852557');
+    fbq('track', 'PageView');
+  </script>
+  <style>
+    .confirm-modal {
+    backdrop-filter: blur(8px); /* Efecto de desenfoque de fondo */
+    background-color: rgba(30, 41, 59, 0.4); /* Azul Varius con transparencia */
+}
+
+.confirm-panel {
+    background: white;
+    border-radius: 2rem; /* Bordes muy redondeados como tus tarjetas */
+    padding: 2.5rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    max-width: 400px;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    text-align: center;
+}
+
+.confirm-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1e293b; /* Azul oscuro Varius[cite: 8] */
+    margin-bottom: 0.75rem;
+}
+
+#confirmMessage {
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.confirm-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+/* Botón Cancelar */
+#confirmCancel {
+    background-color: #f1f5f9;
+    color: #64748b;
+    padding: 0.8rem 1.5rem;
+    border-radius: 1.2rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+#confirmCancel:hover {
+    background-color: #e2e8f0;
+    transform: translateY(-2px);
+}
+
+/* Botón Aceptar (Peligro/Vaciar) */
+#confirmAccept {
+    background-color: #ef4444; /* Rojo para acción de borrado[cite: 8] */
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 1.2rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 15px -3px rgba(239, 68, 68, 0.2);
+    border: none;
+}
+
+#confirmAccept:hover {
+    background-color: #dc2626;
+    transform: translateY(-2px);
+    box-shadow: 0 15px 20px -3px rgba(239, 68, 68, 0.3);
+}
+  </style>  
+</head>
+
+<body class="font-['Inter'] bg-slate-50 text-slate-900">
+  <header class="site-header">
+    <div class="brand">
+      <a href="./">
+        <img src="admin/assets/img/logo-horizontal.webp" width="100rem" alt="Varius">
+      </a>
+    </div>
+    <nav class="top-actions">
+      <a href="login.html" class="cart-btn" aria-label="Abrir Carrito">👤</a>
+      <button id="openCartBtn" class="cart-btn" aria-label="Abrir Carrito">🛒 <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main class="max-w-7xl mx-auto p-6 md:p-10">
+
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+
+      <div class="flex flex-wrap items-center gap-3">
+        <label class="text-sm text-slate-500">Mostrar</label>
+        <select id="catalogPageSize"
+          class="border rounded-full px-3 py-1 text-sm outline-none focus:ring-2 focus:ring-cyan-300">
+          <option value="20">20</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+          <option value="250">250</option>
+        </select>
+        <label class="text-sm text-slate-500">por página</label>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 bg-white p-1 rounded-full shadow-inner border border-slate-100">
+        <div id="catalogCategories"></div>
+      </div>
+
+      <div class="flex items-center gap-4">
+
+        <div class="relative">
+          <input type="text" id="catalogSearch"
+            class="pl-4 pr-10 py-2 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-400"
+          placeholder="Buscar producto..."
+          autocomplete="off" aria-label="Buscar producto" tabindex="0" />
+          <span class="absolute right-3 top-2 text-[10px] text-slate-300 border px-1 rounded">Ctrl + K</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <label class="offer-toggle-label" for="offerToggle">
+            <input type="checkbox" id="offerToggle">
+            <span class="offer-toggle-switch" tabindex="0"><span></span></span>
+            <span class="offer-switch-text">Ofertas</span>
+          </label>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="section-divider">
+      <span>Catalogo de Productos</span>
+    </div>
+    <!-- Productos (grid) - se usa en otras vistas, conservar -->
+    <section class="products-grid px-5" id="productsGrid" aria-live="polite" style="margin-top:22px">
+      <!-- Renderizado por script.js -->
+    </section>
+    <div id="catalogPagination" class="pagination-controls" style="display: flex; gap: 6px;"></div>
+  </main>
+
+  <!-- Custom confirm modal (mejor estilo y accesible) -->
+  <div id="confirmModal" class="confirm-modal hidden" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="confirmTitle">
+    <div class="confirm-panel" role="document">
+      <div class="confirm-body">
+        <h4 id="confirmTitle" class="confirm-title">Confirmar</h4>
+        <p id="confirmMessage">¿Estás seguro?</p>
+      </div>
+      <div class="confirm-actions">
+        <button id="confirmCancel" class="btn-secondary">Cancelar</button>
+        <button id="confirmAccept" class="btn-primary">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="vpnModal" class="product-modal" style="display: none;">
+    <div class="product-modal-panel" style="max-width: 500px; text-align: center;">
+      <div class="product-modal-body">
+        <div style="width: 100%;">
+          <span style="font-size: 3rem;">🌐</span>
+          <h2 style="margin-top: 1rem; color: var(--text);">VPN Detectado</h2>
+          <p style="color: var(--muted); margin-bottom: 1.5rem; line-height: 1.6;">
+            Hemos detectado que estás utilizando una conexión VPN o Proxy. Por motivos de seguridad y para procesar tu
+            compra correctamente, por favor <strong>desactiva el VPN</strong> y recarga la página.
+          </p>
+          <button onclick="window.location.reload()" class="btn-primary" style="width: 100%;">
+            Recargar Página
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product modal (slider + detalles) -->
+  <div id="productModal" class="product-modal hidden" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="productModalTitle">
+    <div class="product-modal-panel" role="document">
+      <button id="productModalClose" class="product-modal-close" aria-label="Cerrar">✕</button>
+      <div class="product-modal-body">
+        <div class="product-modal-left">
+          <div class="product-modal-slider" id="productModalSlider" aria-live="polite"></div>
+          <div class="product-modal-thumbs" id="productModalThumbs" aria-hidden="false"></div>
+          <button class="product-modal-nav prev" id="productModalPrev" aria-label="Anterior foto">‹</button>
+          <button class="product-modal-nav next" id="productModalNext" aria-label="Siguiente foto">›</button>
+        </div>
+        <div class="product-modal-right">
+          <div id="productRibbon" class="product-ribbon" aria-hidden="true">Oferta</div>
+          <h2 id="productModalTitle"></h2>
+          <div id="productModalCategory" class="product-modal-category"></div>
+          <div id="productModalPrices" class="product-modal-prices"></div>
+          <div style="max-height: 200px; overflow-y: auto; padding-right: 15px; margin-bottom: 20px; scrollbar-width: thin;">
+            <p id="productModalDescription" class="product-modal-description"></p>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
+            <label style="display:flex;align-items:center;gap:8px">Cantidad:
+              <input id="productModalQty" type="number" min="1" max="999" value="1"
+                style="width:80px;padding:6px;border-radius:8px;border:1px solid #e6eef6">
+            </label>
+            <button id="productModalAdd" class="btn-primary">Agregar</button>
+            <button id="productModalViewFull" class="btn-secondary" style="display:none">Ver página</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmación simple inline -->
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© Varius - Todos los derechos reservados</div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/auth.js"></script>
+  
+  <script type="module" src="assets/js/catalogo.js"></script>
+  
+  <script type="module" src="assets/js/ui-animations.js"></script>
+  <script type="module" src="assets/js/visits.js"></script>
+  <script type="module" src="assets/js/anti-vpn.js"></script>
+    
+
+
+  <script>
+    const cartBtn = document.getElementById('openCartBtn');
+    cartBtn.addEventListener('click', () => {
+      window.location.href = 'carrito.html';
+    });
+  </script>
+</body>
+
+</html>
